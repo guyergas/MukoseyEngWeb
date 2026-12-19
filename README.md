@@ -2,8 +2,8 @@
 
 אתר סטטי (HTML ו-CSS, ללא שלב בנייה), בעברית ומימין לשמאל.
 
-- אפיון: פרק 19 במסמך האפיון של מוקוסאי הנדסה.
-- עיצוב: לפי ה-Brand book בתיקיית "תוצרי ביניים" של האתר ב-Drive.
+- אפיון: [docs/site-spec.md](docs/site-spec.md).
+- עיצוב: לפי ה-Brand book, [docs/brand-book.md](docs/brand-book.md).
 - פריסה: כל push ל-`main` מפרסם את האתר אוטומטית ב-GitHub Pages (`.github/workflows/deploy.yml`).
 - מצב: אב-טיפוס. תוכן המסומן "טיוטה" ממתין לשאלוני התוכן. האתר חסום לאינדוקס (`noindex`) עד העלייה לאוויר.
 
